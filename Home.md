@@ -10,6 +10,6 @@ Build in Progress relies on the following libraries and resources:
 * [Google Omniauth](https://github.com/zquestz/omniauth-google-oauth2) - for enabling Google Login
 * [Sunspot Solr](https://github.com/sunspot/sunspot) - for search
 
-If you are interested in creating your own instance of Build in Progress, please follow the instructions described in [Running Locally](https://github.com/ttseng/Build-in-Progress/wiki/Running-Locally) first.  If you would like to host the app on Heroku, you can find instructions for how to do so on [Running on Heroku](https://github.com/ttseng/Build-in-Progress/wiki/Deplying-on-Heroku)
+If you are interested in creating your own instance of Build in Progress, please follow the instructions described in [Running Locally](https://github.com/ttseng/Build-in-Progress/wiki/1.-Running-Locally) first.  If you would like to host the app on Heroku, you can find instructions for how to do so on [Deploying on Heroku](https://github.com/ttseng/Build-in-Progress/wiki/2.-Deplying-on-Heroku)
 
-For a description of some of the admin features on Build in Progress, refer to [Build in Progress Admin Features](https://github.com/ttseng/Build-in-Progress/wiki/Build-in-Progress-Admin-Features).
+For a description of some of the admin features on Build in Progress, refer to [Build in Progress Admin Features](https://github.com/ttseng/Build-in-Progress/wiki/3.-Build-in-Progress-Admin-Features).
